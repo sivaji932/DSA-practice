@@ -10,6 +10,7 @@ Contains only lowercase letters → invalid.
 Contains any weak word from ["hello", "passowrd", "happy", "sad"] → invalid.
 
 Otherwise → valid.
+
 """
 
 def check_passwords(passwords):
