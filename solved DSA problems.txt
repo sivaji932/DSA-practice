@@ -32,7 +32,10 @@ leet code 560 - sub array sum equals to k - Medium
 leetcode 724 - find pivot index - Easy 
 LeetCode 523 — Continuous Subarray Sum - Medium (sliding window can't solve this problem)
 leetcode 238 - Product of subarray except itself - Medium
-LeetCode 713 — Subarray Product Less Than K 
+LeetCode 713 — Subarray Product Less Than K
+LeetCode 304 - Range Sum Query 2D - Immutable - Medium
+LeetCode 1732 - Find the Highest Altitude - Easy
+
 
 
 [ SLIDING WINDOW ] - maintain a contigious portion of an array or string ,either the window expand or shrink based on requirement
